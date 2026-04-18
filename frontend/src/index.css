@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-slate-200 font-serif;
+  }
+}
+
+@keyframes pulse-red {
+  0% { transform: scale(1); background-color: rgba(153, 27, 27, 0.2); }
+  50% { transform: scale(1.05); background-color: rgba(153, 27, 27, 0.5); }
+  100% { transform: scale(1); background-color: rgba(153, 27, 27, 0.2); }
+}
+
+.animate-pulse-red {
+  animation: pulse-red 2s ease-in-out infinite;
+}
+
+.bg-aged-paper {
+  background-color: #d2b48c;
+  background-image: radial-gradient(circle at center, #e6d5b8 0%, #d2b48c 100%);
+  color: #2d241e;
+}
+
+.mystery-shadow {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8), 0 0 10px rgba(153, 27, 27, 0.3);
+}
+
+.mystery-border {
+  @apply border-zinc-800 border-2;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-red-900/50 rounded hover:bg-red-800;
+}

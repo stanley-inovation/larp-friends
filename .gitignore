@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+backend/venv/
+
+# Local Data & Uploads
+upload/
+temp_uploads/
+larp_friends.db
+*.log
+*.err
+
+# Large Files & Backups
+*.zip
+play-script/
+analysis/zip_extract/
+larp-friends_backup_*
+
+# OS artifacts
+.DS_Store

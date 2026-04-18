@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.stanley.jubensha.backend</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/stanleytam/clawd/projects/jubensha-lite/backend/venv/bin/uvicorn</string>
+        <string>app.main:app</string>
+        <string>--host</string>
+        <string>0.0.0.0</string>
+        <string>--port</string>
+        <string>8000</string>
+        <string>--app-dir</string>
+        <string>/Users/stanleytam/clawd/projects/jubensha-lite/backend</string>
+        <string>--ssl-keyfile</string>
+        <string>/Users/stanleytam/clawd/certs/apps.stanley-ai.com.key</string>
+        <string>--ssl-certfile</string>
+        <string>/Users/stanleytam/clawd/certs/apps.stanley-ai.com.crt</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/stanleytam/clawd/projects/jubensha-lite/backend.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/stanleytam/clawd/projects/jubensha-lite/backend.err</string>
+</dict>
+</plist>
